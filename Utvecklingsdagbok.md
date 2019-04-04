@@ -1,1 +1,2 @@
-# 2019-04-04
+## 2019-04-04
+### Den här lektionen började jag med mina skisser till projektet. Jag hade lite olika idéer men jag valde att göra en dating site för monster. Jag vill ha en startsida som introducerar sidan och kanske har nyheter eller liknande. Den andra sidan vill jag ska ha liknande tinder att man kan se en person och så kan man gilla personen eller gå vidare. Det ska också finnas en bild på personen och en liten bio om den. 
